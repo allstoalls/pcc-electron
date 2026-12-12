@@ -1,0 +1,93 @@
+{
+  "schema": "direct-python-source-map-v1",
+  "symbols": [
+    {
+      "line": 0,
+      "linked_symbol": "t2p_u7063635f656c656374726f6e5f73656d616e746963735f656c656374726f6e5f636c6970626f6172645f6d657461646174615f7473_s436c6970626f6172644d6574686f645f313130",
+      "module": "electron_clipboard_metadata",
+      "python_module": "pcc_electron.units.electron_clipboard_metadata",
+      "python_name": "Type_pcc_electron_semantics_electron_clipboar_cac2cd7a1b",
+      "source_file": "/sources/pcc-electron/semantics/electron_clipboard_metadata.ts",
+      "symbol": "ClipboardMethod_110",
+      "type_arguments": [],
+      "unit": "pcc_electron_semantics_electron_clipboard_metadata_ts"
+    },
+    {
+      "line": 0,
+      "linked_symbol": "t2p_u7063635f656c656374726f6e5f73656d616e746963735f656c656374726f6e5f636c6970626f6172645f6d657461646174615f7473_s6a73436c6970626f6172644d6574686f64735f313936",
+      "module": "electron_clipboard_metadata",
+      "python_module": "pcc_electron.units.electron_clipboard_metadata",
+      "python_name": "fn_pcc_electron_semantics_electron_clipboar_df0cd6b114",
+      "source_file": "/sources/pcc-electron/semantics/electron_clipboard_metadata.ts",
+      "symbol": "jsClipboardMethods_196",
+      "type_arguments": [],
+      "unit": "pcc_electron_semantics_electron_clipboard_metadata_ts"
+    },
+    {
+      "line": 0,
+      "linked_symbol": "t2p_u7063635f656c656374726f6e5f73656d616e746963735f656c656374726f6e5f636c6970626f6172645f6d657461646174615f7473_s7432705f696e6572745f7374617469635f626f6f747374726170",
+      "module": "electron_clipboard_metadata",
+      "python_module": "pcc_electron.units.electron_clipboard_metadata",
+      "python_name": "fn_pcc_electron_semantics_electron_clipboar_f33011d812",
+      "source_file": "/sources/pcc-electron/semantics/electron_clipboard_metadata.ts",
+      "symbol": "t2p_inert_static_bootstrap",
+      "type_arguments": [],
+      "unit": "pcc_electron_semantics_electron_clipboard_metadata_ts"
+    },
+    {
+      "line": 0,
+      "linked_symbol": "t2p_u7063635f656c656374726f6e5f73656d616e746963735f636c6970626f6172645f6d657461646174615f7473_s636c6970626f6172644d6574686f64436f756e745f313739",
+      "module": "clipboard_metadata",
+      "python_module": "pcc_electron.units.clipboard_metadata",
+      "python_name": "fn_pcc_electron_semantics_clipboard_metadat_5759db68c0",
+      "source_file": "/sources/pcc-electron/semantics/clipboard_metadata.ts",
+      "symbol": "clipboardMethodCount_179",
+      "type_arguments": [],
+      "unit": "pcc_electron_semantics_clipboard_metadata_ts"
+    },
+    {
+      "line": 0,
+      "linked_symbol": "t2p_u7063635f656c656374726f6e5f73656d616e746963735f636c6970626f6172645f6d657461646174615f7473_s636c6970626f6172644d6574686f644e616d655f323632",
+      "module": "clipboard_metadata",
+      "python_module": "pcc_electron.units.clipboard_metadata",
+      "python_name": "fn_pcc_electron_semantics_clipboard_metadat_0a313f4fc7",
+      "source_file": "/sources/pcc-electron/semantics/clipboard_metadata.ts",
+      "symbol": "clipboardMethodName_262",
+      "type_arguments": [],
+      "unit": "pcc_electron_semantics_clipboard_metadata_ts"
+    },
+    {
+      "line": 0,
+      "linked_symbol": "t2p_u7063635f656c656374726f6e5f73656d616e746963735f636c6970626f6172645f6d657461646174615f7473_s636c6970626f6172644d6574686f644c656e6774685f333631",
+      "module": "clipboard_metadata",
+      "python_module": "pcc_electron.units.clipboard_metadata",
+      "python_name": "fn_pcc_electron_semantics_clipboard_metadat_dde32b9a83",
+      "source_file": "/sources/pcc-electron/semantics/clipboard_metadata.ts",
+      "symbol": "clipboardMethodLength_361",
+      "type_arguments": [],
+      "unit": "pcc_electron_semantics_clipboard_metadata_ts"
+    },
+    {
+      "line": 0,
+      "linked_symbol": "t2p_u7063635f656c656374726f6e5f73656d616e746963735f636c6970626f6172645f6d657461646174615f7473_s636c6970626f6172644d6574686f644173796e635f343634",
+      "module": "clipboard_metadata",
+      "python_module": "pcc_electron.units.clipboard_metadata",
+      "python_name": "fn_pcc_electron_semantics_clipboard_metadat_8e46ca2c7a",
+      "source_file": "/sources/pcc-electron/semantics/clipboard_metadata.ts",
+      "symbol": "clipboardMethodAsync_464",
+      "type_arguments": [],
+      "unit": "pcc_electron_semantics_clipboard_metadata_ts"
+    },
+    {
+      "line": 0,
+      "linked_symbol": "t2p_u7063635f656c656374726f6e5f73656d616e746963735f636c6970626f6172645f6d657461646174615f7473_s636c6970626f6172644d6574686f64536f757263655f353636",
+      "module": "clipboard_metadata",
+      "python_module": "pcc_electron.units.clipboard_metadata",
+      "python_name": "fn_pcc_electron_semantics_clipboard_metadat_ec822ac5d4",
+      "source_file": "/sources/pcc-electron/semantics/clipboard_metadata.ts",
+      "symbol": "clipboardMethodSource_566",
+      "type_arguments": [],
+      "unit": "pcc_electron_semantics_clipboard_metadata_ts"
+    }
+  ]
+}

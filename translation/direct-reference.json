@@ -1,0 +1,55 @@
+{
+ "package": "pcc-electron",
+ "reference": "Unchanged pinned TS metadata source (no native clipboard action)",
+ "expected": [
+  {
+   "name": "clear",
+   "length": 0,
+   "text": "()=>e.clear()",
+   "async": false
+  },
+  {
+   "name": "has",
+   "length": 1,
+   "text": "t=>e.has(t)",
+   "async": false
+  },
+  {
+   "name": "readText",
+   "length": 0,
+   "text": "()=>e.readText()",
+   "async": false
+  },
+  {
+   "name": "writeText",
+   "length": 1,
+   "text": "t=>e.writeText(t)",
+   "async": false
+  },
+  {
+   "name": "read",
+   "length": 0,
+   "text": "async()=>(await e.read()).map(e=>o.ClipboardItem[o.kFromNative](e))",
+   "async": true
+  },
+  {
+   "name": "write",
+   "length": 1,
+   "text": "async t=>{if(!Array.isArray(t))throw new TypeError(\"clipboard.write expects an array of ClipboardItem\");const r=[];for(const e of t){if(!(e instanceof o.ClipboardItem))throw new TypeError(\"clipboard.write expects an array of ClipboardItem\");r.push(await e[o.kToNative]())}return e.write(r)}",
+   "async": true
+  }
+ ],
+ "calls": 25,
+ "python_bytes": 18541,
+ "python_files": {
+  "pcc_electron/_support.py": 5588,
+  "pcc_electron/__init__.py": 1451,
+  "pcc_electron/_program.py": 2548,
+  "pcc_electron/__main__.py": 320,
+  "pcc_electron/units/clipboard_metadata.py": 5039,
+  "pcc_electron/units/__init__.py": 0,
+  "pcc_electron/units/electron_clipboard_metadata.py": 3595
+ },
+ "runtime_ir_interpreter": false,
+ "native_pcc1_qualified": false
+}

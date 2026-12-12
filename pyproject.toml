@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pcc-electron"
+version = "0.1.0a0"
+description = "Electron clipboard metadata and renderer bindings in Python"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["pcc-js==0.1.0a0", "pcc-node-runtime==0.1.0a0", "pcc-web==0.1.0a0"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["pcc_electron"]
+
+[project.urls]
+Repository = "https://github.com/allstoalls/pcc-electron"
+Issues = "https://github.com/allstoalls/pcc-electron/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["/pcc_electron", "/README.md", "/LICENSE", "/pyproject.toml", "/translation/*-reference.json", "/tests"]
