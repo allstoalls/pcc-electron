@@ -41,3 +41,36 @@ test('startup exceptions and remote startup URLs release the child',async()=>{
   assert.equal(stopped,1)
  }
 })
+
+test('an owned stream preserves text, idle, exclusive reads and shutdown',async()=>{
+ const {EventEmitter}=await import('node:events')
+ let socket
+ class Transport extends EventEmitter{
+  readyState=1
+  constructor(url,options){
+   super()
+   assert.equal(url.href,'ws://127.0.0.1:18243/events')
+   assert.equal(options.followRedirects,false)
+   assert.equal(options.headers.cookie,'local=unit')
+   socket=this
+   queueMicrotask(()=>this.emit('open'))
+  }
+  send(text){this.emit('message',Buffer.from(text),false)}
+  terminate(){this.readyState=3;this.emit('close')}
+ }
+ const child={async start(){return {url:'http://127.0.0.1:18243/',authenticationCookie:'local=unit'}},async stop(){}}
+ let stream
+ await withDesktopSession(child,(_,p)=>p==='/events',async session=>{
+  stream=await session.connect('/events')
+  assert.deepEqual(await stream.receive(1),{kind:'idle'})
+  const requested=stream.receive(1000)
+  await assert.rejects(stream.receive(5),/one stream/)
+  stream.send('你好 🐳')
+  assert.deepEqual(await requested,{kind:'message',text:'你好 🐳'})
+  socket.emit('error',Error('not forwarded'))
+  assert.deepEqual(await stream.receive(),{kind:'error'})
+ },Transport)
+ assert.equal(socket.readyState,3)
+ assert.deepEqual(await stream.receive(),{kind:'close'})
+ assert.throws(()=>stream.send('late'),/unavailable/)
+})

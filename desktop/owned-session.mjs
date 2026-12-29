@@ -1,6 +1,7 @@
 /** The parent owns one child and its authentication. A document can request
  * relative resource paths only. The child is stopped before the owner dies. */
-export async function withDesktopSession(child, allow, use) {
+export async function withDesktopSession(child, allow, use, WebSocket) {
+  const sockets = new Set()
   const shutdown = new AbortController()
   try {
     const ready = await child.start()
@@ -29,9 +30,76 @@ export async function withDesktopSession(child, allow, use) {
       // Cookies, transport headers and diagnostics stay in the owning process.
       return {status:response.status,body:await response.text()}
     }
-    return await use(Object.freeze({post}))
+    async function connect(path) {
+      const address = target('socket', path)
+      address.protocol = 'ws:'
+      const socket = new WebSocket(address, {
+        headers:{cookie:authenticationCookie}, followRedirects:false, handshakeTimeout:10000,
+        maxPayload:8*1024*1024, perMessageDeflate:false
+      })
+      sockets.add(socket)
+      const pending = []
+      let waiting, ended=false, size=0
+      function enqueue(event) {
+        if (ended) return
+        if (event.kind==='close') ended=true
+        if (waiting) {
+          const notify=waiting
+          waiting=undefined
+          notify(event)
+        } else {
+          size+=event.text?.length ?? 0
+          if (size>8*1024*1024 || pending.length>4096) {
+            ended=true
+            socket.terminate()
+            pending.length=0
+            pending.push({kind:'close'})
+          } else pending.push(event)
+        }
+      }
+      socket.on('error',()=>enqueue({kind:'error'}))
+      socket.on('close',()=>{sockets.delete(socket);enqueue({kind:'close'})})
+      socket.on('message',(data,binary)=>{
+        if (binary) {socket.close(1003);return}
+        enqueue({kind:'message',text:data.toString('utf8')})
+      })
+      await new Promise((resolve,reject)=>{
+        const fail=()=>reject(Error('Desktop stream unavailable'))
+        socket.once('error',fail)
+        socket.once('close',fail)
+        socket.once('open',()=>{
+          socket.off('error',fail)
+          socket.off('close',fail)
+          resolve()
+        })
+      })
+      return Object.freeze({
+        send(text) {
+          if (typeof text!=='string' || ended || shutdown.signal.aborted ||
+              socket.readyState!==1) throw Error('Desktop stream unavailable')
+          socket.send(text)
+        },
+        async receive(ms=0) {
+          if (waiting) throw Error('Only one stream read may be pending')
+          if (pending.length) {
+            const event=pending.shift()
+            size-=event.text?.length ?? 0
+            return event
+          }
+          if (ended || shutdown.signal.aborted) return {kind:'close'}
+          if (!ms) return {kind:'idle'}
+          return new Promise(resolve=>{
+            const timer=setTimeout(()=>{waiting=undefined;resolve({kind:'idle'})},ms)
+            waiting=event=>{clearTimeout(timer);resolve(event)}
+          })
+        },
+        close(){ socket.close() }
+      })
+    }
+    return await use(Object.freeze({post,connect}))
   } finally {
     shutdown.abort()
+    for (const socket of sockets) socket.terminate()
     await child.stop(true)
   }
 }
