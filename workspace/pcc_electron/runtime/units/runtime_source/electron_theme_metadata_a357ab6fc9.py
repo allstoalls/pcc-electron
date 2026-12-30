@@ -1,0 +1,563 @@
+# Generated Python functions and control flow; no executable IR payload.
+import math
+import struct
+import sys
+
+from pcc_electron.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
+from pcc_electron.runtime import _values as _storage
+_linked_fn_t2p_rt_electron_theme_metadata_ts_jsThem_7f63d93b76 = False
+def fn_t2p_rt_electron_theme_metadata_ts_jsThem_7f63d93b76(state):
+    "Generated function: fn_t2p_rt_electron_theme_metadata_ts_jsThem_7f63d93b76"
+    global _linked_fn_t2p_rt_electron_theme_metadata_ts_jsThem_7f63d93b76, unit_c1a906dfc78e
+    if not _linked_fn_t2p_rt_electron_theme_metadata_ts_jsThem_7f63d93b76:
+        from pcc_electron.runtime.units.runtime_source import electron_image_tray_metadata_642981e457 as unit_c1a906dfc78e
+        _linked_fn_t2p_rt_electron_theme_metadata_ts_jsThem_7f63d93b76 = True
+    with state._heap.frame(state, ()) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
+        try:
+            _stmt_stack.append([])
+            try:
+                with _roots.heap.scope_context:
+                    _stmt_stack.append([])
+                    try:
+                        with _roots.heap.scope_context:
+                            try:
+                                value_1 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme", 9.0, "NativeTheme", 0.0, "function NativeTheme() { [native code] }", True)
+                                local_t2p_l0_f2d30b3280_1 = _roots.bind(_Cell(value_1))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_3 = _roots.keep(local_t2p_l0_f2d30b3280_1)
+                            value_4 = value_3
+                        value_5 = _Cell(value_4)
+                        _stmt_stack[-1].append(value_5)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_6 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("Event", 13.0, "Event", 0.0, "function Event() { [native code] }", True)
+                                local_t2p_l1_135d58562b_6 = _roots.bind(_Cell(value_6))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_8 = _roots.keep(local_t2p_l1_135d58562b_6)
+                            value_9 = value_8
+                        value_10 = _Cell(value_9)
+                        _stmt_stack[-1].append(value_10)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_11 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme.instance.shouldUseDarkColors.get", 0.0, "", 0.0, "function () { [native code] }", False)
+                                local_t2p_l2_2f5406a576_11 = _roots.bind(_Cell(value_11))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_13 = _roots.keep(local_t2p_l2_2f5406a576_11)
+                            value_14 = value_13
+                        value_15 = _Cell(value_14)
+                        _stmt_stack[-1].append(value_15)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_16 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme.instance.themeSource.get", 1.0, "", 0.0, "function () { [native code] }", False)
+                                local_t2p_l3_4724bf89c3_16 = _roots.bind(_Cell(value_16))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_18 = _roots.keep(local_t2p_l3_4724bf89c3_16)
+                            value_19 = value_18
+                        value_20 = _Cell(value_19)
+                        _stmt_stack[-1].append(value_20)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_21 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme.instance.themeSource.set", 2.0, "", 0.0, "function () { [native code] }", False)
+                                local_t2p_l4_683efe3e44_21 = _roots.bind(_Cell(value_21))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_23 = _roots.keep(local_t2p_l4_683efe3e44_21)
+                            value_24 = value_23
+                        value_25 = _Cell(value_24)
+                        _stmt_stack[-1].append(value_25)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_26 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme.instance.shouldUseHighContrastColors.get", 3.0, "", 0.0, "function () { [native code] }", False)
+                                local_t2p_l5_b0cb50bf84_26 = _roots.bind(_Cell(value_26))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_28 = _roots.keep(local_t2p_l5_b0cb50bf84_26)
+                            value_29 = value_28
+                        value_30 = _Cell(value_29)
+                        _stmt_stack[-1].append(value_30)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_31 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme.instance.shouldUseDarkColorsForSystemIntegratedUI.get", 4.0, "", 0.0, "function () { [native code] }", False)
+                                local_t2p_l6_67104717c4_31 = _roots.bind(_Cell(value_31))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_33 = _roots.keep(local_t2p_l6_67104717c4_31)
+                            value_34 = value_33
+                        value_35 = _Cell(value_34)
+                        _stmt_stack[-1].append(value_35)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_36 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme.instance.shouldUseInvertedColorScheme.get", 5.0, "", 0.0, "function () { [native code] }", False)
+                                local_t2p_l7_cf2c831fd4_36 = _roots.bind(_Cell(value_36))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_38 = _roots.keep(local_t2p_l7_cf2c831fd4_36)
+                            value_39 = value_38
+                        value_40 = _Cell(value_39)
+                        _stmt_stack[-1].append(value_40)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_41 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme.instance.inForcedColorsMode.get", 6.0, "", 0.0, "function () { [native code] }", False)
+                                local_t2p_l8_73d7c64049_41 = _roots.bind(_Cell(value_41))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_43 = _roots.keep(local_t2p_l8_73d7c64049_41)
+                            value_44 = value_43
+                        value_45 = _Cell(value_44)
+                        _stmt_stack[-1].append(value_45)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_46 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme.instance.prefersReducedTransparency.get", 7.0, "", 0.0, "function () { [native code] }", False)
+                                local_t2p_l9_48b1474cb7_46 = _roots.bind(_Cell(value_46))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_48 = _roots.keep(local_t2p_l9_48b1474cb7_46)
+                            value_49 = value_48
+                        value_50 = _Cell(value_49)
+                        _stmt_stack[-1].append(value_50)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_51 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme.instance.shouldDifferentiateWithoutColor.get", 8.0, "", 0.0, "function () { [native code] }", False)
+                                local_t2p_l10_bfb1783f2d_51 = _roots.bind(_Cell(value_51))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_53 = _roots.keep(local_t2p_l10_bfb1783f2d_51)
+                            value_54 = value_53
+                        value_55 = _Cell(value_54)
+                        _stmt_stack[-1].append(value_55)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_56 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("NativeTheme.prototype.constructor", 9.0, "NativeTheme", 0.0, "function NativeTheme() { [native code] }", True)
+                                local_t2p_l11_3de17e38ad_56 = _roots.bind(_Cell(value_56))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_58 = _roots.keep(local_t2p_l11_3de17e38ad_56)
+                            value_59 = value_58
+                        value_60 = _Cell(value_59)
+                        _stmt_stack[-1].append(value_60)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_61 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("Event.prototype.preventDefault", 11.0, "preventDefault", 0.0, "function preventDefault() { [native code] }", False)
+                                local_t2p_l12_ce5cecb714_61 = _roots.bind(_Cell(value_61))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_63 = _roots.keep(local_t2p_l12_ce5cecb714_61)
+                            value_64 = value_63
+                        value_65 = _Cell(value_64)
+                        _stmt_stack[-1].append(value_65)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_66 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("Event.prototype.defaultPrevented.get", 12.0, "", 0.0, "function () { [native code] }", False)
+                                local_t2p_l13_7c5e0b83ce_66 = _roots.bind(_Cell(value_66))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_68 = _roots.keep(local_t2p_l13_7c5e0b83ce_66)
+                            value_69 = value_68
+                        value_70 = _Cell(value_69)
+                        _stmt_stack[-1].append(value_70)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_71 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_d363e8a7cc("Event.prototype.constructor", 13.0, "Event", 0.0, "function Event() { [native code] }", True)
+                                local_t2p_l14_1e0578a88a_71 = _roots.bind(_Cell(value_71))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_73 = _roots.keep(local_t2p_l14_1e0578a88a_71)
+                            value_74 = value_73
+                        value_75 = _Cell(value_74)
+                        _stmt_stack[-1].append(value_75)
+                        value_76 = _roots.keep(_Vector([value_5, value_10, value_15, value_20, value_25, value_30, value_35, value_40, value_45, value_50, value_55, value_60, value_65, value_70, value_75], 15))
+                        local_t2p_l15_c11a0aeb31_76 = _roots.bind(_Cell(value_76))
+                    except (_Return, _Thrown) as _stmt_error:
+                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                            _stmt_stack[-2].append(_stmt_error.value)
+                        raise
+                    finally:
+                        _stmt_stack.pop()
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    value_78 = _roots.keep(local_t2p_l15_c11a0aeb31_76)
+                    value_79 = value_78
+                _roots.operands[0].append(value_79)
+                return value_79
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            return None
+        except _Return as returned:
+            return returned.value
+
+_linked_fn_t2p_rt_electron_theme_metadata_ts_jsThem_239adc1645 = False
+def fn_t2p_rt_electron_theme_metadata_ts_jsThem_239adc1645(state):
+    "Generated function: fn_t2p_rt_electron_theme_metadata_ts_jsThem_239adc1645"
+    global _linked_fn_t2p_rt_electron_theme_metadata_ts_jsThem_239adc1645, unit_c1a906dfc78e
+    if not _linked_fn_t2p_rt_electron_theme_metadata_ts_jsThem_239adc1645:
+        from pcc_electron.runtime.units.runtime_source import electron_image_tray_metadata_642981e457 as unit_c1a906dfc78e
+        _linked_fn_t2p_rt_electron_theme_metadata_ts_jsThem_239adc1645 = True
+    with state._heap.frame(state, ()) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
+        try:
+            _stmt_stack.append([])
+            try:
+                with _roots.heap.scope_context:
+                    _stmt_stack.append([])
+                    try:
+                        with _roots.heap.scope_context:
+                            try:
+                                value_1 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme.instance", "shouldUseDarkColors", True, True, False, True)
+                                local_t2p_l16_0ee134e0ea_1 = _roots.bind(_Cell(value_1))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_3 = _roots.keep(local_t2p_l16_0ee134e0ea_1)
+                            value_4 = value_3
+                        value_5 = _Cell(value_4)
+                        _stmt_stack[-1].append(value_5)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_6 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme.instance", "themeSource", True, True, False, True)
+                                local_t2p_l17_abcbcd630c_6 = _roots.bind(_Cell(value_6))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_8 = _roots.keep(local_t2p_l17_abcbcd630c_6)
+                            value_9 = value_8
+                        value_10 = _Cell(value_9)
+                        _stmt_stack[-1].append(value_10)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_11 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme.instance", "shouldUseHighContrastColors", True, True, False, True)
+                                local_t2p_l18_8601e4b9fd_11 = _roots.bind(_Cell(value_11))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_13 = _roots.keep(local_t2p_l18_8601e4b9fd_11)
+                            value_14 = value_13
+                        value_15 = _Cell(value_14)
+                        _stmt_stack[-1].append(value_15)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_16 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme.instance", "shouldUseDarkColorsForSystemIntegratedUI", True, True, False, True)
+                                local_t2p_l19_4c1a73dcb3_16 = _roots.bind(_Cell(value_16))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_18 = _roots.keep(local_t2p_l19_4c1a73dcb3_16)
+                            value_19 = value_18
+                        value_20 = _Cell(value_19)
+                        _stmt_stack[-1].append(value_20)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_21 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme.instance", "shouldUseInvertedColorScheme", True, True, False, True)
+                                local_t2p_l20_414de710bd_21 = _roots.bind(_Cell(value_21))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_23 = _roots.keep(local_t2p_l20_414de710bd_21)
+                            value_24 = value_23
+                        value_25 = _Cell(value_24)
+                        _stmt_stack[-1].append(value_25)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_26 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme.instance", "inForcedColorsMode", True, True, False, True)
+                                local_t2p_l21_5df930dc86_26 = _roots.bind(_Cell(value_26))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_28 = _roots.keep(local_t2p_l21_5df930dc86_26)
+                            value_29 = value_28
+                        value_30 = _Cell(value_29)
+                        _stmt_stack[-1].append(value_30)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_31 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme.instance", "prefersReducedTransparency", True, True, False, True)
+                                local_t2p_l22_ac72df1520_31 = _roots.bind(_Cell(value_31))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_33 = _roots.keep(local_t2p_l22_ac72df1520_31)
+                            value_34 = value_33
+                        value_35 = _Cell(value_34)
+                        _stmt_stack[-1].append(value_35)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_36 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme.instance", "shouldDifferentiateWithoutColor", True, True, False, True)
+                                local_t2p_l23_70c7383ef8_36 = _roots.bind(_Cell(value_36))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_38 = _roots.keep(local_t2p_l23_70c7383ef8_36)
+                            value_39 = value_38
+                        value_40 = _Cell(value_39)
+                        _stmt_stack[-1].append(value_40)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_41 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme.prototype", "constructor", False, True, True, False)
+                                local_t2p_l24_80c640f929_41 = _roots.bind(_Cell(value_41))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_43 = _roots.keep(local_t2p_l24_80c640f929_41)
+                            value_44 = value_43
+                        value_45 = _Cell(value_44)
+                        _stmt_stack[-1].append(value_45)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_46 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme", "length", False, True, False, False)
+                                local_t2p_l25_e68f9c066f_46 = _roots.bind(_Cell(value_46))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_48 = _roots.keep(local_t2p_l25_e68f9c066f_46)
+                            value_49 = value_48
+                        value_50 = _Cell(value_49)
+                        _stmt_stack[-1].append(value_50)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_51 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme", "name", False, True, False, False)
+                                local_t2p_l26_3953cfda15_51 = _roots.bind(_Cell(value_51))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_53 = _roots.keep(local_t2p_l26_3953cfda15_51)
+                            value_54 = value_53
+                        value_55 = _Cell(value_54)
+                        _stmt_stack[-1].append(value_55)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_56 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("NativeTheme", "prototype", False, False, True, False)
+                                local_t2p_l27_bbe1d21ecf_56 = _roots.bind(_Cell(value_56))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_58 = _roots.keep(local_t2p_l27_bbe1d21ecf_56)
+                            value_59 = value_58
+                        value_60 = _Cell(value_59)
+                        _stmt_stack[-1].append(value_60)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_61 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("Event.prototype", "preventDefault", True, True, True, False)
+                                local_t2p_l28_fa5f01525c_61 = _roots.bind(_Cell(value_61))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_63 = _roots.keep(local_t2p_l28_fa5f01525c_61)
+                            value_64 = value_63
+                        value_65 = _Cell(value_64)
+                        _stmt_stack[-1].append(value_65)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_66 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("Event.prototype", "defaultPrevented", True, True, False, True)
+                                local_t2p_l29_4c5d1997b2_66 = _roots.bind(_Cell(value_66))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_68 = _roots.keep(local_t2p_l29_4c5d1997b2_66)
+                            value_69 = value_68
+                        value_70 = _Cell(value_69)
+                        _stmt_stack[-1].append(value_70)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_71 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("Event.prototype", "constructor", False, True, True, False)
+                                local_t2p_l30_f4b3324412_71 = _roots.bind(_Cell(value_71))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_73 = _roots.keep(local_t2p_l30_f4b3324412_71)
+                            value_74 = value_73
+                        value_75 = _Cell(value_74)
+                        _stmt_stack[-1].append(value_75)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_76 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("Event", "length", False, True, False, False)
+                                local_t2p_l31_c45a39a612_76 = _roots.bind(_Cell(value_76))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_78 = _roots.keep(local_t2p_l31_c45a39a612_76)
+                            value_79 = value_78
+                        value_80 = _Cell(value_79)
+                        _stmt_stack[-1].append(value_80)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_81 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("Event", "name", False, True, False, False)
+                                local_t2p_l32_adacdc6612_81 = _roots.bind(_Cell(value_81))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_83 = _roots.keep(local_t2p_l32_adacdc6612_81)
+                            value_84 = value_83
+                        value_85 = _Cell(value_84)
+                        _stmt_stack[-1].append(value_85)
+                        with _roots.heap.scope_context:
+                            try:
+                                value_86 = unit_c1a906dfc78e.Type_t2p_rt_electron_image_tray_metadata_ts_J_13d334743e("Event", "prototype", False, False, True, False)
+                                local_t2p_l33_2273933e52_86 = _roots.bind(_Cell(value_86))
+                            finally:
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_88 = _roots.keep(local_t2p_l33_2273933e52_86)
+                            value_89 = value_88
+                        value_90 = _Cell(value_89)
+                        _stmt_stack[-1].append(value_90)
+                        value_91 = _roots.keep(_Vector([value_5, value_10, value_15, value_20, value_25, value_30, value_35, value_40, value_45, value_50, value_55, value_60, value_65, value_70, value_75, value_80, value_85, value_90], 18))
+                        local_t2p_l34_ff37ecc8ca_91 = _roots.bind(_Cell(value_91))
+                    except (_Return, _Thrown) as _stmt_error:
+                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                            _stmt_stack[-2].append(_stmt_error.value)
+                        raise
+                    finally:
+                        _stmt_stack.pop()
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    value_93 = _roots.keep(local_t2p_l34_ff37ecc8ca_91)
+                    value_94 = value_93
+                _roots.operands[0].append(value_94)
+                return value_94
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
+                raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            return None
+        except _Return as returned:
+            return returned.value
+
+def fn_t2p_rt_electron_theme_metadata_ts_t2p_in_35c6210714(state) -> None:
+    "Generated function: fn_t2p_rt_electron_theme_metadata_ts_t2p_in_35c6210714"
+    with state._heap.frame(state, ()) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
+        try:
+            return None
+        except _Return as returned:
+            return returned.value

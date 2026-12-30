@@ -13,6 +13,15 @@ from pcc_electron import clipboardMethodName
 assert clipboardMethodName(3) == "writeText"
 ```
 
+## Workspace renderer
+
+The [workspace profile](workspace/profile.json) supplies `pcc_electron.runtime`
+for the [Harness workspace](https://github.com/allstoalls/harness/tree/main/workspace).
+It provides desktop renderer bindings and the document transport. The [desktop](desktop) directory owns the parent session and pipe lifecycle.
+The workspace and welcome renderer use separate import roots. Keep the sibling
+checkouts together and run `python3.15 -I tools/run_workspace.py --verify`
+from Harness to check the complete set of package hashes and ABI identifiers.
+
 ## Runtime and tests
 
 The `pcc_electron.runtime` subpackage contains Python modules for the

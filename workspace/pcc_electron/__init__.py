@@ -1,0 +1,1 @@
+"""Linked desktop workspace profile."""
