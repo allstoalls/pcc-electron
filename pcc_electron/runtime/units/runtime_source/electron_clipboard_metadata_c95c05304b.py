@@ -32,78 +32,131 @@ class Type_t2p_rt_electron_clipboard_metadata_ts_Cl_faa85385b1(_RecordFields):
 def fn_t2p_rt_electron_clipboard_metadata_ts_js_6de64c73e4(state):
     "Generated function: fn_t2p_rt_electron_clipboard_metadata_ts_js_6de64c73e4"
     with state._heap.frame(state, ()) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
         try:
-            with _roots.heap.statement_context:
+            _stmt_stack.append([])
+            try:
                 with _roots.heap.scope_context:
-                    with _roots.heap.statement_context:
+                    _stmt_stack.append([])
+                    try:
                         with _roots.heap.scope_context:
                             try:
                                 value_1 = Type_t2p_rt_electron_clipboard_metadata_ts_Cl_faa85385b1("clear", 0.0, "()=>e.clear()", False)
-                                local_t2p_l13441_f8bf5e5e39_1 = _roots.bind(_Cell(value_1))
+                                local_t2p_l24520_a40349ca35_1 = _roots.bind(_Cell(value_1))
                             finally:
-                                _roots.heap.poll()
-                            value_3 = _roots.keep(local_t2p_l13441_f8bf5e5e39_1)
-                            value_4 = _roots.keep(value_3)
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_3 = _roots.keep(local_t2p_l24520_a40349ca35_1)
+                            value_4 = value_3
                         value_5 = _Cell(value_4)
-                        _roots.operands[-1].append(value_5)
+                        _stmt_stack[-1].append(value_5)
                         with _roots.heap.scope_context:
                             try:
                                 value_6 = Type_t2p_rt_electron_clipboard_metadata_ts_Cl_faa85385b1("has", 1.0, "t=>e.has(t)", False)
-                                local_t2p_l13442_f4bd778737_6 = _roots.bind(_Cell(value_6))
+                                local_t2p_l24521_34111cfe20_6 = _roots.bind(_Cell(value_6))
                             finally:
-                                _roots.heap.poll()
-                            value_8 = _roots.keep(local_t2p_l13442_f4bd778737_6)
-                            value_9 = _roots.keep(value_8)
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_8 = _roots.keep(local_t2p_l24521_34111cfe20_6)
+                            value_9 = value_8
                         value_10 = _Cell(value_9)
-                        _roots.operands[-1].append(value_10)
+                        _stmt_stack[-1].append(value_10)
                         with _roots.heap.scope_context:
                             try:
                                 value_11 = Type_t2p_rt_electron_clipboard_metadata_ts_Cl_faa85385b1("readText", 0.0, "()=>e.readText()", False)
-                                local_t2p_l13443_00791ab6eb_11 = _roots.bind(_Cell(value_11))
+                                local_t2p_l24522_f32b15e491_11 = _roots.bind(_Cell(value_11))
                             finally:
-                                _roots.heap.poll()
-                            value_13 = _roots.keep(local_t2p_l13443_00791ab6eb_11)
-                            value_14 = _roots.keep(value_13)
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_13 = _roots.keep(local_t2p_l24522_f32b15e491_11)
+                            value_14 = value_13
                         value_15 = _Cell(value_14)
-                        _roots.operands[-1].append(value_15)
+                        _stmt_stack[-1].append(value_15)
                         with _roots.heap.scope_context:
                             try:
                                 value_16 = Type_t2p_rt_electron_clipboard_metadata_ts_Cl_faa85385b1("writeText", 1.0, "t=>e.writeText(t)", False)
-                                local_t2p_l13444_54c68c89ed_16 = _roots.bind(_Cell(value_16))
+                                local_t2p_l24523_9e213fa256_16 = _roots.bind(_Cell(value_16))
                             finally:
-                                _roots.heap.poll()
-                            value_18 = _roots.keep(local_t2p_l13444_54c68c89ed_16)
-                            value_19 = _roots.keep(value_18)
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_18 = _roots.keep(local_t2p_l24523_9e213fa256_16)
+                            value_19 = value_18
                         value_20 = _Cell(value_19)
-                        _roots.operands[-1].append(value_20)
+                        _stmt_stack[-1].append(value_20)
                         with _roots.heap.scope_context:
                             try:
                                 value_21 = Type_t2p_rt_electron_clipboard_metadata_ts_Cl_faa85385b1("read", 0.0, "async()=>(await e.read()).map(e=>o.ClipboardItem[o.kFromNative](e))", True)
-                                local_t2p_l13445_b3c79ed027_21 = _roots.bind(_Cell(value_21))
+                                local_t2p_l24524_5173a54846_21 = _roots.bind(_Cell(value_21))
                             finally:
-                                _roots.heap.poll()
-                            value_23 = _roots.keep(local_t2p_l13445_b3c79ed027_21)
-                            value_24 = _roots.keep(value_23)
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_23 = _roots.keep(local_t2p_l24524_5173a54846_21)
+                            value_24 = value_23
                         value_25 = _Cell(value_24)
-                        _roots.operands[-1].append(value_25)
+                        _stmt_stack[-1].append(value_25)
                         with _roots.heap.scope_context:
                             try:
                                 value_26 = Type_t2p_rt_electron_clipboard_metadata_ts_Cl_faa85385b1("write", 1.0, "async t=>{if(!Array.isArray(t))throw new TypeError(\"clipboard.write expects an array of ClipboardItem\");const r=[];for(const e of t){if(!(e instanceof o.ClipboardItem))throw new TypeError(\"clipboard.write expects an array of ClipboardItem\");r.push(await e[o.kToNative]())}return e.write(r)}", True)
-                                local_t2p_l13446_d17e71093b_26 = _roots.bind(_Cell(value_26))
+                                local_t2p_l24525_0ac0411a83_26 = _roots.bind(_Cell(value_26))
                             finally:
-                                _roots.heap.poll()
-                            value_28 = _roots.keep(local_t2p_l13446_d17e71093b_26)
-                            value_29 = _roots.keep(value_28)
+                                if _stmt_heap.tables:
+                                    _stmt_heap.work += 1
+                                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                                        _stmt_heap.collect()
+                            value_28 = _roots.keep(local_t2p_l24525_0ac0411a83_26)
+                            value_29 = value_28
                         value_30 = _Cell(value_29)
-                        _roots.operands[-1].append(value_30)
+                        _stmt_stack[-1].append(value_30)
                         value_31 = _roots.keep(_Vector([value_5, value_10, value_15, value_20, value_25, value_30], 6))
-                        local_t2p_l13447_7a9a2ff9c8_31 = _roots.bind(_Cell(value_31))
-                    value_33 = _roots.keep(local_t2p_l13447_7a9a2ff9c8_31)
-                    value_34 = _roots.keep(value_33)
+                        local_t2p_l24526_74ea110843_31 = _roots.bind(_Cell(value_31))
+                    except (_Return, _Thrown) as _stmt_error:
+                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                            _stmt_stack[-2].append(_stmt_error.value)
+                        raise
+                    finally:
+                        _stmt_stack.pop()
+                        if _stmt_heap.tables:
+                            _stmt_heap.work += 1
+                            if _stmt_heap.work >= _stmt_heap._poll_at:
+                                _stmt_heap.collect()
+                    value_33 = _roots.keep(local_t2p_l24526_74ea110843_31)
+                    value_34 = value_33
                 _roots.operands[0].append(value_34)
                 return value_34
-            with _roots.heap.statement_context:
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
+            _stmt_stack.append([])
+            try:
                 raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+            except (_Return, _Thrown) as _stmt_error:
+                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
+                    _stmt_stack[-2].append(_stmt_error.value)
+                raise
+            finally:
+                _stmt_stack.pop()
+                if _stmt_heap.tables:
+                    _stmt_heap.work += 1
+                    if _stmt_heap.work >= _stmt_heap._poll_at:
+                        _stmt_heap.collect()
             return None
         except _Return as returned:
             return returned.value
@@ -111,6 +164,8 @@ def fn_t2p_rt_electron_clipboard_metadata_ts_js_6de64c73e4(state):
 def fn_t2p_rt_electron_clipboard_metadata_ts_t2_23a4c5b77b(state) -> None:
     "Generated function: fn_t2p_rt_electron_clipboard_metadata_ts_t2_23a4c5b77b"
     with state._heap.frame(state, ()) as _roots:
+        _stmt_stack = _roots.operands
+        _stmt_heap = _roots.heap
         try:
             return None
         except _Return as returned:
