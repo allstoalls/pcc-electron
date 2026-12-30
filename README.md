@@ -22,6 +22,13 @@ The workspace and welcome renderer use separate import roots. Keep the sibling
 checkouts together and run `python3.15 -I tools/run_workspace.py --verify`
 from Harness to check the complete set of package hashes and ABI identifiers.
 
+The parent can use `desktop/pcc_desktop_session.py` to call an owned service
+before a document starts. Use `with parent_session(command, env=env, cwd=home)
+as post` and call `status, body = post('/query', text)` inside that scope.
+The child defines the allowed routes. A parent session keeps its descriptors
+private and closes the channel on a partial or timed-out response. Open a
+separate `document_session` for a renderer that needs the document pipes.
+
 ## Runtime and tests
 
 The `pcc_electron.runtime` subpackage contains Python modules for the
