@@ -3,7 +3,7 @@ import math
 import struct
 import sys
 
-from pcc_electron.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
+from pcc_electron.runtime._support import PortableFault, _Continue, _Break, _UNINITIALIZED, _MOVED, _Cell, _RecordFields, _FlatEnum, _reference_identity, _Function, _Tuple, _Vector, _Return, _Thrown, _Exit, _Abort, _CleanupScope, _Unwinding, _Heap, _WeakMap, _HostValue, _leave, _t2p_decimal_literal, _t2p_float_text, _host_process, os, _new_native_services
 from pcc_electron.runtime import _values as _storage
 class Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596(_RecordFields):
     "Source record: t2p_u7432705f72745f656c656374726f6e5f6d61696e5f6d657461646174615f7473_s4a734d61696e43616c6c61626c655f313032"
@@ -25,648 +25,164 @@ class Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596(_RecordFields):
     def _slot_text_982d9e3eb9(self):
         return self._cell(2)
 
-def fn_t2p_rt_electron_main_metadata_ts_jsMainC_b340404dd5(state, local_t2p_l0_f2d30b3280_0):
+def fn_t2p_rt_electron_main_metadata_ts_jsMainC_b340404dd5(state, local_t2p_l0_f2d30b3280_0, _by_value=False):
     "Generated function: fn_t2p_rt_electron_main_metadata_ts_jsMainC_b340404dd5"
-    with state._heap.frame(state, (local_t2p_l0_f2d30b3280_0,)) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            _stmt_stack.append([])
-            try:
-                value_2 = local_t2p_l0_f2d30b3280_0.get()
-                value_3 = value_2 == "BrowserWindow"
-                if value_3:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_4 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("BrowserWindow", 0.0, "function BrowserWindow() { [native code] }")
-                                local_t2p_l1_135d58562b_4 = _roots.bind(_Cell(value_4))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_6 = _roots.keep(local_t2p_l1_135d58562b_4)
-                            value_7 = value_6
-                        _roots.operands[0].append(value_7)
-                        return value_7
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_8 = local_t2p_l0_f2d30b3280_0.get()
-                value_9 = value_8 == "getAppPath"
-                if value_9:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_10 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("getAppPath", 0.0, "function getAppPath() { [native code] }")
-                                local_t2p_l2_2f5406a576_10 = _roots.bind(_Cell(value_10))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_12 = _roots.keep(local_t2p_l2_2f5406a576_10)
-                            value_13 = value_12
-                        _roots.operands[0].append(value_13)
-                        return value_13
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_14 = local_t2p_l0_f2d30b3280_0.get()
-                value_15 = value_14 == "handle"
-                if value_15:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_16 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("", 2.0, "(e,t)=>{if(this._invokeHandlers.has(e))throw new Error(`Attempted to register a second handler for '${e}'`);if(\"function\"!=typeof t)throw new TypeError(`Expected handler to be a function, but found type '${typeof t}'`);this._invokeHandlers.set(e,t)}")
-                                local_t2p_l3_4724bf89c3_16 = _roots.bind(_Cell(value_16))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_18 = _roots.keep(local_t2p_l3_4724bf89c3_16)
-                            value_19 = value_18
-                        _roots.operands[0].append(value_19)
-                        return value_19
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_20 = local_t2p_l0_f2d30b3280_0.get()
-                value_21 = value_20 == "removeHandler"
-                if value_21:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_22 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("removeHandler", 1.0, "removeHandler(e){this._invokeHandlers.delete(e)}")
-                                local_t2p_l4_683efe3e44_22 = _roots.bind(_Cell(value_22))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_24 = _roots.keep(local_t2p_l4_683efe3e44_22)
-                            value_25 = value_24
-                        _roots.operands[0].append(value_25)
-                        return value_25
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_26 = local_t2p_l0_f2d30b3280_0.get()
-                value_27 = value_26 == "URL"
-                if value_27:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_28 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("URL", 1.0, "class URL {\n  #context;\n  #searchParams;\n  #searchParamsModified;\n\n  static {\n    isURLInstance = (value) => typeof value === 'object' && value !== null && #context in value;\n\n    getURLHref = (value) => {\n      value.#ensureSearchParamsUpdated();\n      return value.#context.href;\n    };\n\n    setURLSearchParamsModified = (obj) => {\n      // When URLSearchParams changes, we lazily update URL on the next read/write for performance.\n      obj.#searchParamsModified = true;\n\n      // If URL has an existing search, remove it without cascading back to URLSearchParams.\n      // Do this to avoid any internal confusion about whether URLSearchParams or URL is up-to-date.\n      if (obj.#context.hasSearch) {\n        obj.#updateContext(bindingUrl.update(obj.#context.href, updateActions.kSearch, ''));\n      }\n    };\n  }\n\n  constructor(input, base = undefined, parseSymbol = undefined) {\n    if (arguments.length === 0) {\n      throw new ERR_MISSING_ARGS('url');\n    }\n\n    // StringPrototypeToWellFormed is not needed.\n    if (typeof input !== 'string') {\n      input = `${input}`;\n    }\n\n    if (base !== undefined && typeof base !== 'string') {\n      base = `${base}`;\n    }\n\n    let href;\n    if (arguments.length < 3) {\n      href = bindingUrl.parse(input, base, true);\n    } else {\n      const raiseException = parseSymbol !== kParseURLSymbol;\n      const interpretAsWindowsPath = parseSymbol === kCreateURLFromWindowsPathSymbol;\n      const pathToFileURL = interpretAsWindowsPath || (parseSymbol === kCreateURLFromPosixPathSymbol);\n      href = pathToFileURL ?\n        bindingUrl.pathToFileURL(input, interpretAsWindowsPath, base) :\n        bindingUrl.parse(input, base, raiseException);\n    }\n\n    // Delay context allocation until parse finishes so invalid URLs that\n    // throw do not pay for an unused URLContext. Initialize in one shot\n    // from the binding snapshot instead of writing an empty context first.\n    this.#context = href ? new URLContext(href) : new URLContext();\n    markTransferMode(this, false, false);\n  }\n\n  static parse(input, base = undefined) {\n    if (arguments.length === 0) {\n      throw new ERR_MISSING_ARGS('url');\n    }\n    const parsedURLObject = new URL(input, base, kParseURLSymbol);\n    return parsedURLObject.href ? parsedURLObject : null;\n  }\n\n  [inspect.custom](depth, opts) {\n    if (typeof depth === 'number' && depth < 0)\n      return this;\n\n    const constructor = getConstructorOf(this) || URL;\n    const obj = { __proto__: { constructor } };\n\n    obj.href = this.href;\n    obj.origin = this.origin;\n    obj.protocol = this.protocol;\n    obj.username = this.username;\n    obj.password = this.password;\n    obj.host = this.host;\n    obj.hostname = this.hostname;\n    obj.port = this.port;\n    obj.pathname = this.pathname;\n    obj.search = this.search;\n    obj.searchParams = this.searchParams;\n    obj.hash = this.hash;\n\n    if (opts.showHidden) {\n      obj[contextForInspect] = this.#context;\n    }\n\n    return `${constructor.name} ${inspect(obj, opts)}`;\n  }\n\n  #getSearchFromContext() {\n    if (!this.#context.hasSearch) return '';\n    let endsAt = this.#context.href.length;\n    if (this.#context.hasHash) endsAt = this.#context.hash_start;\n    if (endsAt - this.#context.search_start <= 1) return '';\n    return StringPrototypeSlice(this.#context.href, this.#context.search_start, endsAt);\n  }\n\n  #getSearchFromParams() {\n    if (!this.#searchParams?.size) return '';\n    return `?${this.#searchParams}`;\n  }\n\n  #ensureSearchParamsUpdated() {\n    // URL is updated lazily to greatly improve performance when URLSearchParams is updated repeatedly.\n    // If URLSearchParams has been modified, reflect that back into URL, without cascading back.\n    if (this.#searchParamsModified) {\n      this.#searchParamsModified = false;\n      this.#updateContext(bindingUrl.update(this.#context.href, updateActions.kSearch, this.#getSearchFromParams()));\n    }\n  }\n\n  /**\n   * Update the internal context state for URL.\n   * @param {string} href New href string from `bindingUrl.update`.\n   * @param {boolean} [shouldUpdateSearchParams] If the update has potential to update search params (href/search).\n   */\n  #updateContext(href, shouldUpdateSearchParams = false) {\n    const previousSearch = shouldUpdateSearchParams && this.#searchParams &&\n      (this.#searchParamsModified ? this.#getSearchFromParams() : this.#getSearchFromContext());\n\n    setURLContextFromBinding(this.#context, href);\n\n    if (this.#searchParams) {\n      // If the search string has updated, URL becomes the source of truth, and we update URLSearchParams.\n      // Only do this when we're expecting it to have changed, otherwise a change to hash etc.\n      // would incorrectly compare the URLSearchParams state to the empty URL search state.\n      if (shouldUpdateSearchParams) {\n        const currentSearch = this.#getSearchFromContext();\n        if (previousSearch !== currentSearch) {\n          setURLSearchParams(this.#searchParams, currentSearch);\n          this.#searchParamsModified = false;\n        }\n      }\n\n      // If we have a URLSearchParams, ensure that URL is up-to-date with any modification to it.\n      this.#ensureSearchParamsUpdated();\n    }\n  }\n\n  toString() {\n    // Updates to URLSearchParams are lazily propagated to URL, so we need to check we're in sync.\n    this.#ensureSearchParamsUpdated();\n    return this.#context.href;\n  }\n\n  get href() {\n    // Updates to URLSearchParams are lazily propagated to URL, so we need to check we're in sync.\n    this.#ensureSearchParamsUpdated();\n    return this.#context.href;\n  }\n\n  set href(value) {\n    value = `${value}`;\n    const href = bindingUrl.update(this.#context.href, updateActions.kHref, value);\n    if (!href) { throw new ERR_INVALID_URL(value); }\n    this.#updateContext(href, true);\n  }\n\n  // readonly\n  get origin() {\n    const protocol = StringPrototypeSlice(this.#context.href, 0, this.#context.protocol_end);\n\n    // Check if scheme_type is not `NOT_SPECIAL`\n    if (this.#context.scheme_type !== 1) {\n      // Check if scheme_type is `FILE`\n      if (this.#context.scheme_type === 6) {\n        return 'null';\n      }\n      return `${protocol}//${this.host}`;\n    }\n\n    if (protocol === 'blob:') {\n      const path = this.pathname;\n      if (path.length > 0) {\n        try {\n          const out = new URL(path);\n          // Only return origin of scheme is `http` or `https`\n          // Otherwise return a new opaque origin (null).\n          if (out.#context.scheme_type === 0 || out.#context.scheme_type === 2) {\n            return `${out.protocol}//${out.host}`;\n          }\n        } catch {\n          // Do nothing.\n        }\n      }\n    }\n\n    return 'null';\n  }\n\n  get protocol() {\n    return StringPrototypeSlice(this.#context.href, 0, this.#context.protocol_end);\n  }\n\n  set protocol(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kProtocol, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get username() {\n    if (this.#context.protocol_end + 2 < this.#context.username_end) {\n      return StringPrototypeSlice(this.#context.href, this.#context.protocol_end + 2, this.#context.username_end);\n    }\n    return '';\n  }\n\n  set username(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kUsername, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get password() {\n    if (this.#context.host_start - this.#context.username_end > 0) {\n      return StringPrototypeSlice(this.#context.href, this.#context.username_end + 1, this.#context.host_start);\n    }\n    return '';\n  }\n\n  set password(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kPassword, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get host() {\n    let startsAt = this.#context.host_start;\n    if (this.#context.href[startsAt] === '@') {\n      startsAt++;\n    }\n    // If we have an empty host, then the space between components.host_end and\n    // components.pathname_start may be occupied by /.\n    if (startsAt === this.#context.host_end) {\n      return '';\n    }\n    return StringPrototypeSlice(this.#context.href, startsAt, this.#context.pathname_start);\n  }\n\n  set host(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kHost, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get hostname() {\n    let startsAt = this.#context.host_start;\n    // host_start might be \"@\" if the URL has credentials\n    if (this.#context.href[startsAt] === '@') {\n      startsAt++;\n    }\n    return StringPrototypeSlice(this.#context.href, startsAt, this.#context.host_end);\n  }\n\n  set hostname(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kHostname, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get port() {\n    if (this.#context.hasPort) {\n      return `${this.#context.port}`;\n    }\n    return '';\n  }\n\n  set port(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kPort, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get pathname() {\n    let endsAt;\n    if (this.#context.hasSearch) {\n      endsAt = this.#context.search_start;\n    } else if (this.#context.hasHash) {\n      endsAt = this.#context.hash_start;\n    }\n    return StringPrototypeSlice(this.#context.href, this.#context.pathname_start, endsAt);\n  }\n\n  set pathname(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kPathname, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get search() {\n    // Updates to URLSearchParams are lazily propagated to URL, so we need to check we're in sync.\n    this.#ensureSearchParamsUpdated();\n    return this.#getSearchFromContext();\n  }\n\n  set search(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kSearch, StringPrototypeToWellFormed(`${value}`));\n    if (href) {\n      this.#updateContext(href, true);\n    }\n  }\n\n  // readonly\n  get searchParams() {\n    // Create URLSearchParams on demand to greatly improve the URL performance.\n    if (this.#searchParams == null) {\n      this.#searchParams = new URLSearchParams(this.#getSearchFromContext());\n      setURLSearchParamsContext(this.#searchParams, this);\n      this.#searchParamsModified = false;\n    }\n    return this.#searchParams;\n  }\n\n  get hash() {\n    if (!this.#context.hasHash || (this.#context.href.length - this.#context.hash_start <= 1)) {\n      return '';\n    }\n    return StringPrototypeSlice(this.#context.href, this.#context.hash_start);\n  }\n\n  set hash(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kHash, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  toJSON() {\n    // Updates to URLSearchParams are lazily propagated to URL, so we need to check we're in sync.\n    this.#ensureSearchParamsUpdated();\n    return this.#context.href;\n  }\n\n  static canParse(url, base = undefined) {\n    if (arguments.length === 0) {\n      throw new ERR_MISSING_ARGS('url');\n    }\n\n    if (typeof url !== 'string') {\n      url = `${url}`;\n    }\n\n    if (base !== undefined) {\n      return bindingUrl.canParse(url, typeof base === 'string' ? base : `${base}`);\n    }\n\n    // It is important to differentiate the canParse call statements\n    // since they resolve into different v8 fast api overloads.\n    return bindingUrl.canParse(url);\n  }\n}")
-                                local_t2p_l5_b0cb50bf84_28 = _roots.bind(_Cell(value_28))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_30 = _roots.keep(local_t2p_l5_b0cb50bf84_28)
-                            value_31 = value_30
-                        _roots.operands[0].append(value_31)
-                        return value_31
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_32 = local_t2p_l0_f2d30b3280_0.get()
-                value_33 = value_32 == "join"
-                if value_33:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_34 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("join", 0.0, "join(...args) {\n    if (args.length === 0)\n      return '.';\n\n    const path = [];\n    for (let i = 0; i < args.length; ++i) {\n      const arg = args[i];\n      validateString(arg, 'path');\n      if (arg.length > 0) {\n        path.push(arg);\n      }\n    }\n\n    if (path.length === 0)\n      return '.';\n\n    return posix.normalize(ArrayPrototypeJoin(path, '/'));\n  }")
-                                local_t2p_l6_67104717c4_34 = _roots.bind(_Cell(value_34))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_36 = _roots.keep(local_t2p_l6_67104717c4_34)
-                            value_37 = value_36
-                        _roots.operands[0].append(value_37)
-                        return value_37
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_38 = local_t2p_l0_f2d30b3280_0.get()
-                value_39 = value_38 == "fileURLToPath"
-                if value_39:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_40 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("fileURLToPath", 1.0, "function fileURLToPath(path, options = kEmptyObject) {\n  const windows = options?.windows;\n  if (typeof path === 'string')\n    path = new URL(path);\n  else if (!isURL(path))\n    throw new ERR_INVALID_ARG_TYPE('path', ['string', 'URL'], path);\n  if (path.protocol === 'electron:')\n    return 'electron';\n  if (path.protocol !== 'file:')\n    throw new ERR_INVALID_URL_SCHEME('file');\n  return (windows ?? isWindows) ? getPathFromURLWin32(path) : getPathFromURLPosix(path);\n}")
-                                local_t2p_l7_cf2c831fd4_40 = _roots.bind(_Cell(value_40))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_42 = _roots.keep(local_t2p_l7_cf2c831fd4_40)
-                            value_43 = value_42
-                        _roots.operands[0].append(value_43)
-                        return value_43
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_44 = local_t2p_l0_f2d30b3280_0.get()
-                value_45 = value_44 == "show"
-                if value_45:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_46 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("show", 0.0, "function show() { [native code] }")
-                                local_t2p_l8_73d7c64049_46 = _roots.bind(_Cell(value_46))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_48 = _roots.keep(local_t2p_l8_73d7c64049_46)
-                            value_49 = value_48
-                        _roots.operands[0].append(value_49)
-                        return value_49
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_50 = local_t2p_l0_f2d30b3280_0.get()
-                value_51 = value_50 == "destroy"
-                if value_51:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_52 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("destroy", 0.0, "function destroy() { [native code] }")
-                                local_t2p_l9_48b1474cb7_52 = _roots.bind(_Cell(value_52))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_54 = _roots.keep(local_t2p_l9_48b1474cb7_52)
-                            value_55 = value_54
-                        _roots.operands[0].append(value_55)
-                        return value_55
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_56 = local_t2p_l0_f2d30b3280_0.get()
-                value_57 = value_56 == "isDestroyed"
-                if value_57:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_58 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("isDestroyed", 0.0, "function isDestroyed() { [native code] }")
-                                local_t2p_l10_bfb1783f2d_58 = _roots.bind(_Cell(value_58))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_60 = _roots.keep(local_t2p_l10_bfb1783f2d_58)
-                            value_61 = value_60
-                        _roots.operands[0].append(value_61)
-                        return value_61
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_62 = local_t2p_l0_f2d30b3280_0.get()
-                value_63 = value_62 == "loadFile"
-                if value_63:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_64 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("", 0.0, "function(...e){return this.webContents.loadFile(...e)}")
-                                local_t2p_l11_3de17e38ad_64 = _roots.bind(_Cell(value_64))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_66 = _roots.keep(local_t2p_l11_3de17e38ad_64)
-                            value_67 = value_66
-                        _roots.operands[0].append(value_67)
-                        return value_67
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_68 = local_t2p_l0_f2d30b3280_0.get()
-                value_69 = value_68 == "once"
-                if value_69:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_70 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("once", 2.0, "function once(type, listener) {\n  checkListener(listener);\n\n  this.on(type, _onceWrap(this, type, listener));\n  return this;\n}")
-                                local_t2p_l12_ce5cecb714_70 = _roots.bind(_Cell(value_70))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_72 = _roots.keep(local_t2p_l12_ce5cecb714_70)
-                            value_73 = value_72
-                        _roots.operands[0].append(value_73)
-                        return value_73
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_74 = local_t2p_l0_f2d30b3280_0.get()
-                value_75 = value_74 == "on"
-                if value_75:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_76 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("addListener", 2.0, "function addListener(type, listener) {\n  return _addListener(this, type, listener, false);\n}")
-                                local_t2p_l13_7c5e0b83ce_76 = _roots.bind(_Cell(value_76))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_78 = _roots.keep(local_t2p_l13_7c5e0b83ce_76)
-                            value_79 = value_78
-                        _roots.operands[0].append(value_79)
-                        return value_79
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                value_80 = local_t2p_l0_f2d30b3280_0.get()
-                value_81 = value_80 == "setWindowOpenHandler"
-                if value_81:
-                    _stmt_stack.append([])
-                    try:
-                        with _roots.heap.scope_context:
-                            try:
-                                value_82 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("", 1.0, "function(e){this._windowOpenHandler=e}")
-                                local_t2p_l14_1e0578a88a_82 = _roots.bind(_Cell(value_82))
-                            finally:
-                                if _stmt_heap.tables:
-                                    _stmt_heap.work += 1
-                                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                                        _stmt_heap.collect()
-                            value_84 = _roots.keep(local_t2p_l14_1e0578a88a_82)
-                            value_85 = value_84
-                        _roots.operands[0].append(value_85)
-                        return value_85
-                    except (_Return, _Thrown) as _stmt_error:
-                        if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                            _stmt_stack[-2].append(_stmt_error.value)
-                        raise
-                    finally:
-                        _stmt_stack.pop()
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                else:
-                    pass
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                with _roots.heap.scope_context:
-                    try:
-                        value_86 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("", 0.0, "")
-                        local_t2p_l15_c11a0aeb31_86 = _roots.bind(_Cell(value_86))
-                    finally:
-                        if _stmt_heap.tables:
-                            _stmt_heap.work += 1
-                            if _stmt_heap.work >= _stmt_heap._poll_at:
-                                _stmt_heap.collect()
-                    value_88 = _roots.keep(local_t2p_l15_c11a0aeb31_86)
-                    value_89 = value_88
-                _roots.operands[0].append(value_89)
-                return value_89
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            _stmt_stack.append([])
-            try:
-                raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
-            except (_Return, _Thrown) as _stmt_error:
-                if _stmt_error.value is not None and not isinstance(_stmt_error.value, (float, int, str, bytes)):
-                    _stmt_stack[-2].append(_stmt_error.value)
-                raise
-            finally:
-                _stmt_stack.pop()
-                if _stmt_heap.tables:
-                    _stmt_heap.work += 1
-                    if _stmt_heap.work >= _stmt_heap._poll_at:
-                        _stmt_heap.collect()
-            return None
-        except _Return as returned:
-            return returned.value
+    if not _by_value:
+        local_t2p_l0_f2d30b3280_0 = local_t2p_l0_f2d30b3280_0._value if not local_t2p_l0_f2d30b3280_0._state else local_t2p_l0_f2d30b3280_0.get()
+    try:
+        value_2 = local_t2p_l0_f2d30b3280_0
+        value_3 = value_2 == "BrowserWindow"
+        if value_3:
+            value_4 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("BrowserWindow", 0.0, "function BrowserWindow() { [native code] }")
+            local_t2p_l1_135d58562b_4 = _Cell(value_4)
+            value_6 = local_t2p_l1_135d58562b_4
+            value_7 = value_6
+            return value_7
+        else:
+            pass
+        value_8 = local_t2p_l0_f2d30b3280_0
+        value_9 = value_8 == "getAppPath"
+        if value_9:
+            value_10 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("getAppPath", 0.0, "function getAppPath() { [native code] }")
+            local_t2p_l2_2f5406a576_10 = _Cell(value_10)
+            value_12 = local_t2p_l2_2f5406a576_10
+            value_13 = value_12
+            return value_13
+        else:
+            pass
+        value_14 = local_t2p_l0_f2d30b3280_0
+        value_15 = value_14 == "handle"
+        if value_15:
+            value_16 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("", 2.0, "(e,t)=>{if(this._invokeHandlers.has(e))throw new Error(`Attempted to register a second handler for '${e}'`);if(\"function\"!=typeof t)throw new TypeError(`Expected handler to be a function, but found type '${typeof t}'`);this._invokeHandlers.set(e,t)}")
+            local_t2p_l3_4724bf89c3_16 = _Cell(value_16)
+            value_18 = local_t2p_l3_4724bf89c3_16
+            value_19 = value_18
+            return value_19
+        else:
+            pass
+        value_20 = local_t2p_l0_f2d30b3280_0
+        value_21 = value_20 == "removeHandler"
+        if value_21:
+            value_22 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("removeHandler", 1.0, "removeHandler(e){this._invokeHandlers.delete(e)}")
+            local_t2p_l4_683efe3e44_22 = _Cell(value_22)
+            value_24 = local_t2p_l4_683efe3e44_22
+            value_25 = value_24
+            return value_25
+        else:
+            pass
+        value_26 = local_t2p_l0_f2d30b3280_0
+        value_27 = value_26 == "URL"
+        if value_27:
+            value_28 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("URL", 1.0, "class URL {\n  #context;\n  #searchParams;\n  #searchParamsModified;\n\n  static {\n    isURLInstance = (value) => typeof value === 'object' && value !== null && #context in value;\n\n    getURLHref = (value) => {\n      value.#ensureSearchParamsUpdated();\n      return value.#context.href;\n    };\n\n    setURLSearchParamsModified = (obj) => {\n      // When URLSearchParams changes, we lazily update URL on the next read/write for performance.\n      obj.#searchParamsModified = true;\n\n      // If URL has an existing search, remove it without cascading back to URLSearchParams.\n      // Do this to avoid any internal confusion about whether URLSearchParams or URL is up-to-date.\n      if (obj.#context.hasSearch) {\n        obj.#updateContext(bindingUrl.update(obj.#context.href, updateActions.kSearch, ''));\n      }\n    };\n  }\n\n  constructor(input, base = undefined, parseSymbol = undefined) {\n    if (arguments.length === 0) {\n      throw new ERR_MISSING_ARGS('url');\n    }\n\n    // StringPrototypeToWellFormed is not needed.\n    if (typeof input !== 'string') {\n      input = `${input}`;\n    }\n\n    if (base !== undefined && typeof base !== 'string') {\n      base = `${base}`;\n    }\n\n    let href;\n    if (arguments.length < 3) {\n      href = bindingUrl.parse(input, base, true);\n    } else {\n      const raiseException = parseSymbol !== kParseURLSymbol;\n      const interpretAsWindowsPath = parseSymbol === kCreateURLFromWindowsPathSymbol;\n      const pathToFileURL = interpretAsWindowsPath || (parseSymbol === kCreateURLFromPosixPathSymbol);\n      href = pathToFileURL ?\n        bindingUrl.pathToFileURL(input, interpretAsWindowsPath, base) :\n        bindingUrl.parse(input, base, raiseException);\n    }\n\n    // Delay context allocation until parse finishes so invalid URLs that\n    // throw do not pay for an unused URLContext. Initialize in one shot\n    // from the binding snapshot instead of writing an empty context first.\n    this.#context = href ? new URLContext(href) : new URLContext();\n    markTransferMode(this, false, false);\n  }\n\n  static parse(input, base = undefined) {\n    if (arguments.length === 0) {\n      throw new ERR_MISSING_ARGS('url');\n    }\n    const parsedURLObject = new URL(input, base, kParseURLSymbol);\n    return parsedURLObject.href ? parsedURLObject : null;\n  }\n\n  [inspect.custom](depth, opts) {\n    if (typeof depth === 'number' && depth < 0)\n      return this;\n\n    const constructor = getConstructorOf(this) || URL;\n    const obj = { __proto__: { constructor } };\n\n    obj.href = this.href;\n    obj.origin = this.origin;\n    obj.protocol = this.protocol;\n    obj.username = this.username;\n    obj.password = this.password;\n    obj.host = this.host;\n    obj.hostname = this.hostname;\n    obj.port = this.port;\n    obj.pathname = this.pathname;\n    obj.search = this.search;\n    obj.searchParams = this.searchParams;\n    obj.hash = this.hash;\n\n    if (opts.showHidden) {\n      obj[contextForInspect] = this.#context;\n    }\n\n    return `${constructor.name} ${inspect(obj, opts)}`;\n  }\n\n  #getSearchFromContext() {\n    if (!this.#context.hasSearch) return '';\n    let endsAt = this.#context.href.length;\n    if (this.#context.hasHash) endsAt = this.#context.hash_start;\n    if (endsAt - this.#context.search_start <= 1) return '';\n    return StringPrototypeSlice(this.#context.href, this.#context.search_start, endsAt);\n  }\n\n  #getSearchFromParams() {\n    if (!this.#searchParams?.size) return '';\n    return `?${this.#searchParams}`;\n  }\n\n  #ensureSearchParamsUpdated() {\n    // URL is updated lazily to greatly improve performance when URLSearchParams is updated repeatedly.\n    // If URLSearchParams has been modified, reflect that back into URL, without cascading back.\n    if (this.#searchParamsModified) {\n      this.#searchParamsModified = false;\n      this.#updateContext(bindingUrl.update(this.#context.href, updateActions.kSearch, this.#getSearchFromParams()));\n    }\n  }\n\n  /**\n   * Update the internal context state for URL.\n   * @param {string} href New href string from `bindingUrl.update`.\n   * @param {boolean} [shouldUpdateSearchParams] If the update has potential to update search params (href/search).\n   */\n  #updateContext(href, shouldUpdateSearchParams = false) {\n    const previousSearch = shouldUpdateSearchParams && this.#searchParams &&\n      (this.#searchParamsModified ? this.#getSearchFromParams() : this.#getSearchFromContext());\n\n    setURLContextFromBinding(this.#context, href);\n\n    if (this.#searchParams) {\n      // If the search string has updated, URL becomes the source of truth, and we update URLSearchParams.\n      // Only do this when we're expecting it to have changed, otherwise a change to hash etc.\n      // would incorrectly compare the URLSearchParams state to the empty URL search state.\n      if (shouldUpdateSearchParams) {\n        const currentSearch = this.#getSearchFromContext();\n        if (previousSearch !== currentSearch) {\n          setURLSearchParams(this.#searchParams, currentSearch);\n          this.#searchParamsModified = false;\n        }\n      }\n\n      // If we have a URLSearchParams, ensure that URL is up-to-date with any modification to it.\n      this.#ensureSearchParamsUpdated();\n    }\n  }\n\n  toString() {\n    // Updates to URLSearchParams are lazily propagated to URL, so we need to check we're in sync.\n    this.#ensureSearchParamsUpdated();\n    return this.#context.href;\n  }\n\n  get href() {\n    // Updates to URLSearchParams are lazily propagated to URL, so we need to check we're in sync.\n    this.#ensureSearchParamsUpdated();\n    return this.#context.href;\n  }\n\n  set href(value) {\n    value = `${value}`;\n    const href = bindingUrl.update(this.#context.href, updateActions.kHref, value);\n    if (!href) { throw new ERR_INVALID_URL(value); }\n    this.#updateContext(href, true);\n  }\n\n  // readonly\n  get origin() {\n    const protocol = StringPrototypeSlice(this.#context.href, 0, this.#context.protocol_end);\n\n    // Check if scheme_type is not `NOT_SPECIAL`\n    if (this.#context.scheme_type !== 1) {\n      // Check if scheme_type is `FILE`\n      if (this.#context.scheme_type === 6) {\n        return 'null';\n      }\n      return `${protocol}//${this.host}`;\n    }\n\n    if (protocol === 'blob:') {\n      const path = this.pathname;\n      if (path.length > 0) {\n        try {\n          const out = new URL(path);\n          // Only return origin of scheme is `http` or `https`\n          // Otherwise return a new opaque origin (null).\n          if (out.#context.scheme_type === 0 || out.#context.scheme_type === 2) {\n            return `${out.protocol}//${out.host}`;\n          }\n        } catch {\n          // Do nothing.\n        }\n      }\n    }\n\n    return 'null';\n  }\n\n  get protocol() {\n    return StringPrototypeSlice(this.#context.href, 0, this.#context.protocol_end);\n  }\n\n  set protocol(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kProtocol, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get username() {\n    if (this.#context.protocol_end + 2 < this.#context.username_end) {\n      return StringPrototypeSlice(this.#context.href, this.#context.protocol_end + 2, this.#context.username_end);\n    }\n    return '';\n  }\n\n  set username(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kUsername, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get password() {\n    if (this.#context.host_start - this.#context.username_end > 0) {\n      return StringPrototypeSlice(this.#context.href, this.#context.username_end + 1, this.#context.host_start);\n    }\n    return '';\n  }\n\n  set password(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kPassword, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get host() {\n    let startsAt = this.#context.host_start;\n    if (this.#context.href[startsAt] === '@') {\n      startsAt++;\n    }\n    // If we have an empty host, then the space between components.host_end and\n    // components.pathname_start may be occupied by /.\n    if (startsAt === this.#context.host_end) {\n      return '';\n    }\n    return StringPrototypeSlice(this.#context.href, startsAt, this.#context.pathname_start);\n  }\n\n  set host(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kHost, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get hostname() {\n    let startsAt = this.#context.host_start;\n    // host_start might be \"@\" if the URL has credentials\n    if (this.#context.href[startsAt] === '@') {\n      startsAt++;\n    }\n    return StringPrototypeSlice(this.#context.href, startsAt, this.#context.host_end);\n  }\n\n  set hostname(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kHostname, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get port() {\n    if (this.#context.hasPort) {\n      return `${this.#context.port}`;\n    }\n    return '';\n  }\n\n  set port(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kPort, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get pathname() {\n    let endsAt;\n    if (this.#context.hasSearch) {\n      endsAt = this.#context.search_start;\n    } else if (this.#context.hasHash) {\n      endsAt = this.#context.hash_start;\n    }\n    return StringPrototypeSlice(this.#context.href, this.#context.pathname_start, endsAt);\n  }\n\n  set pathname(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kPathname, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  get search() {\n    // Updates to URLSearchParams are lazily propagated to URL, so we need to check we're in sync.\n    this.#ensureSearchParamsUpdated();\n    return this.#getSearchFromContext();\n  }\n\n  set search(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kSearch, StringPrototypeToWellFormed(`${value}`));\n    if (href) {\n      this.#updateContext(href, true);\n    }\n  }\n\n  // readonly\n  get searchParams() {\n    // Create URLSearchParams on demand to greatly improve the URL performance.\n    if (this.#searchParams == null) {\n      this.#searchParams = new URLSearchParams(this.#getSearchFromContext());\n      setURLSearchParamsContext(this.#searchParams, this);\n      this.#searchParamsModified = false;\n    }\n    return this.#searchParams;\n  }\n\n  get hash() {\n    if (!this.#context.hasHash || (this.#context.href.length - this.#context.hash_start <= 1)) {\n      return '';\n    }\n    return StringPrototypeSlice(this.#context.href, this.#context.hash_start);\n  }\n\n  set hash(value) {\n    const href = bindingUrl.update(this.#context.href, updateActions.kHash, `${value}`);\n    if (href) {\n      this.#updateContext(href);\n    }\n  }\n\n  toJSON() {\n    // Updates to URLSearchParams are lazily propagated to URL, so we need to check we're in sync.\n    this.#ensureSearchParamsUpdated();\n    return this.#context.href;\n  }\n\n  static canParse(url, base = undefined) {\n    if (arguments.length === 0) {\n      throw new ERR_MISSING_ARGS('url');\n    }\n\n    if (typeof url !== 'string') {\n      url = `${url}`;\n    }\n\n    if (base !== undefined) {\n      return bindingUrl.canParse(url, typeof base === 'string' ? base : `${base}`);\n    }\n\n    // It is important to differentiate the canParse call statements\n    // since they resolve into different v8 fast api overloads.\n    return bindingUrl.canParse(url);\n  }\n}")
+            local_t2p_l5_b0cb50bf84_28 = _Cell(value_28)
+            value_30 = local_t2p_l5_b0cb50bf84_28
+            value_31 = value_30
+            return value_31
+        else:
+            pass
+        value_32 = local_t2p_l0_f2d30b3280_0
+        value_33 = value_32 == "join"
+        if value_33:
+            value_34 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("join", 0.0, "join(...args) {\n    if (args.length === 0)\n      return '.';\n\n    const path = [];\n    for (let i = 0; i < args.length; ++i) {\n      const arg = args[i];\n      validateString(arg, 'path');\n      if (arg.length > 0) {\n        path.push(arg);\n      }\n    }\n\n    if (path.length === 0)\n      return '.';\n\n    return posix.normalize(ArrayPrototypeJoin(path, '/'));\n  }")
+            local_t2p_l6_67104717c4_34 = _Cell(value_34)
+            value_36 = local_t2p_l6_67104717c4_34
+            value_37 = value_36
+            return value_37
+        else:
+            pass
+        value_38 = local_t2p_l0_f2d30b3280_0
+        value_39 = value_38 == "fileURLToPath"
+        if value_39:
+            value_40 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("fileURLToPath", 1.0, "function fileURLToPath(path, options = kEmptyObject) {\n  const windows = options?.windows;\n  if (typeof path === 'string')\n    path = new URL(path);\n  else if (!isURL(path))\n    throw new ERR_INVALID_ARG_TYPE('path', ['string', 'URL'], path);\n  if (path.protocol === 'electron:')\n    return 'electron';\n  if (path.protocol !== 'file:')\n    throw new ERR_INVALID_URL_SCHEME('file');\n  return (windows ?? isWindows) ? getPathFromURLWin32(path) : getPathFromURLPosix(path);\n}")
+            local_t2p_l7_cf2c831fd4_40 = _Cell(value_40)
+            value_42 = local_t2p_l7_cf2c831fd4_40
+            value_43 = value_42
+            return value_43
+        else:
+            pass
+        value_44 = local_t2p_l0_f2d30b3280_0
+        value_45 = value_44 == "show"
+        if value_45:
+            value_46 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("show", 0.0, "function show() { [native code] }")
+            local_t2p_l8_73d7c64049_46 = _Cell(value_46)
+            value_48 = local_t2p_l8_73d7c64049_46
+            value_49 = value_48
+            return value_49
+        else:
+            pass
+        value_50 = local_t2p_l0_f2d30b3280_0
+        value_51 = value_50 == "destroy"
+        if value_51:
+            value_52 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("destroy", 0.0, "function destroy() { [native code] }")
+            local_t2p_l9_48b1474cb7_52 = _Cell(value_52)
+            value_54 = local_t2p_l9_48b1474cb7_52
+            value_55 = value_54
+            return value_55
+        else:
+            pass
+        value_56 = local_t2p_l0_f2d30b3280_0
+        value_57 = value_56 == "isDestroyed"
+        if value_57:
+            value_58 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("isDestroyed", 0.0, "function isDestroyed() { [native code] }")
+            local_t2p_l10_bfb1783f2d_58 = _Cell(value_58)
+            value_60 = local_t2p_l10_bfb1783f2d_58
+            value_61 = value_60
+            return value_61
+        else:
+            pass
+        value_62 = local_t2p_l0_f2d30b3280_0
+        value_63 = value_62 == "loadFile"
+        if value_63:
+            value_64 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("", 0.0, "function(...e){return this.webContents.loadFile(...e)}")
+            local_t2p_l11_3de17e38ad_64 = _Cell(value_64)
+            value_66 = local_t2p_l11_3de17e38ad_64
+            value_67 = value_66
+            return value_67
+        else:
+            pass
+        value_68 = local_t2p_l0_f2d30b3280_0
+        value_69 = value_68 == "once"
+        if value_69:
+            value_70 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("once", 2.0, "function once(type, listener) {\n  checkListener(listener);\n\n  this.on(type, _onceWrap(this, type, listener));\n  return this;\n}")
+            local_t2p_l12_ce5cecb714_70 = _Cell(value_70)
+            value_72 = local_t2p_l12_ce5cecb714_70
+            value_73 = value_72
+            return value_73
+        else:
+            pass
+        value_74 = local_t2p_l0_f2d30b3280_0
+        value_75 = value_74 == "on"
+        if value_75:
+            value_76 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("addListener", 2.0, "function addListener(type, listener) {\n  return _addListener(this, type, listener, false);\n}")
+            local_t2p_l13_7c5e0b83ce_76 = _Cell(value_76)
+            value_78 = local_t2p_l13_7c5e0b83ce_76
+            value_79 = value_78
+            return value_79
+        else:
+            pass
+        value_80 = local_t2p_l0_f2d30b3280_0
+        value_81 = value_80 == "setWindowOpenHandler"
+        if value_81:
+            value_82 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("", 1.0, "function(e){this._windowOpenHandler=e}")
+            local_t2p_l14_1e0578a88a_82 = _Cell(value_82)
+            value_84 = local_t2p_l14_1e0578a88a_82
+            value_85 = value_84
+            return value_85
+        else:
+            pass
+        value_86 = Type_t2p_rt_electron_main_metadata_ts_JsMainC_949bcfd596("", 0.0, "")
+        local_t2p_l15_c11a0aeb31_86 = _Cell(value_86)
+        value_88 = local_t2p_l15_c11a0aeb31_86
+        value_89 = value_88
+        return value_89
+        raise PortableFault(1, "t2p: control reached the end of a function that returns a value")
+        return None
+    except _Return as returned:
+        return returned.value
 
 def fn_t2p_rt_electron_main_metadata_ts_t2p_ine_e12b8a5887(state) -> None:
     "Generated function: fn_t2p_rt_electron_main_metadata_ts_t2p_ine_e12b8a5887"
-    with state._heap.frame(state, ()) as _roots:
-        _stmt_stack = _roots.operands
-        _stmt_heap = _roots.heap
-        try:
-            return None
-        except _Return as returned:
-            return returned.value
+    try:
+        return None
+    except _Return as returned:
+        return returned.value
