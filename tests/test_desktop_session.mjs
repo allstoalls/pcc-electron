@@ -2,7 +2,37 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {createServer} from 'node:http'
 import {once} from 'node:events'
-import {withDesktopSession} from '../desktop/owned-session.mjs'
+import {withDesktopSession,withParentService} from '../desktop/owned-session.mjs'
+
+test('bind the parent service before use and stop once on all exit paths',async()=>{
+  for (const step of ['invalid','bind','use','complete']) {
+    const trace=[]
+    const child={
+      async start(){
+        trace.push('start')
+        return {url:'http://127.0.0.1:23781/',authenticationCookie:step==='invalid' ? undefined : 'local=unit'}
+      },
+      async stop(force){assert.equal(force,true);trace.push('stop')}
+    }
+    const service={read:async()=>42}
+    const request=withParentService(child,async(url,cookie)=>{
+      assert.equal(url,'http://127.0.0.1:23781/')
+      assert.equal(cookie,'local=unit')
+      trace.push('bind')
+      if(step==='bind') throw Error('bind failure')
+      return service
+    },async bound=>{
+      assert.equal(bound,service)
+      trace.push('use')
+      if(step==='use') throw Error('service failure')
+      return bound.read()
+    })
+    if(step==='complete') assert.equal(await request,42)
+    else await assert.rejects(request,/Invalid desktop|bind failure|service failure/)
+    const invoked=step==='invalid'?[]:step==='bind'?['bind']:['bind','use']
+    assert.deepEqual(trace,['start',...invoked,'stop'])
+  }
+})
 
 test('only a granted relative path on the owned child receives its cookie',async()=>{
  const received=[]

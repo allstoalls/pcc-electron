@@ -29,6 +29,11 @@ The child defines the allowed routes. A parent session keeps its descriptors
 private and closes the channel on a partial or timed-out response. Open a
 separate `document_session` for a renderer that needs the document pipes.
 
+On the Node side, `withParentService(child, bind, use)` checks the owned
+loopback endpoint, calls the application's client factory and gives the
+result to `use`. The child shuts down when that operation returns or throws.
+Keep the factory and client in the parent process.
+
 ## Runtime and tests
 
 The `pcc_electron.runtime` subpackage contains Python modules for the

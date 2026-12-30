@@ -1,17 +1,32 @@
-/** The parent owns one child and its authentication. A document can request
- * relative resource paths only. The child is stopped before the owner dies. */
+/** Only the process owning the child may bind a native service to its endpoint. */
+async function ownedEndpoint(child) {
+  const {url: address, authenticationCookie} = await child.start()
+  const url = new URL(address)
+  if (url.protocol !== 'http:' || url.hostname !== '127.0.0.1' || !url.port ||
+      url.username || url.password || url.pathname !== '/' || url.search || url.hash ||
+      typeof authenticationCookie !== 'string' || !authenticationCookie || /[\r\n]/.test(authenticationCookie)) {
+    throw Error('Invalid desktop startup response')
+  }
+  return {url, authenticationCookie}
+}
+
+/** Bind the application's original client in the parent. Consumers receive
+ * only the client, without a general transport or the startup handshake. */
+export async function withParentService(child, bind, use) {
+  try {
+    const {url, authenticationCookie} = await ownedEndpoint(child)
+    return await use(await bind(url.href, authenticationCookie))
+  } finally {
+    await child.stop(true)
+  }
+}
+
+/** A document can request relative resource paths only. */
 export async function withDesktopSession(child, allow, use, WebSocket) {
   const sockets = new Set()
   const shutdown = new AbortController()
   try {
-    const ready = await child.start()
-    const {authenticationCookie} = ready
-    const url = new URL(ready.url)
-    if (url.protocol !== 'http:' || url.hostname !== '127.0.0.1' || !url.port ||
-        url.username || url.password || url.pathname !== '/' || url.search || url.hash ||
-        !authenticationCookie || /[\r\n]/.test(authenticationCookie)) {
-      throw Error('Invalid desktop startup response')
-    }
+    const {url, authenticationCookie} = await ownedEndpoint(child)
     const target = (kind, path) => {
       if (shutdown.signal.aborted) throw Error('Desktop session is closed')
       if (typeof path !== 'string' || !/^\/(?:[a-zA-Z0-9_$.-]+\/)*[a-zA-Z0-9_$.-]+$/.test(path) ||
